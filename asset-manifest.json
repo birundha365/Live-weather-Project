@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/Live-weather-Project.git/static/css/main.31d6cfe0.css",
-    "main.js": "/Live-weather-Project.git/static/js/main.9f8b6d3a.js",
-    "static/js/453.4bba39a9.chunk.js": "/Live-weather-Project.git/static/js/453.4bba39a9.chunk.js",
-    "index.html": "/Live-weather-Project.git/index.html",
-    "main.9f8b6d3a.js.map": "/Live-weather-Project.git/static/js/main.9f8b6d3a.js.map",
-    "453.4bba39a9.chunk.js.map": "/Live-weather-Project.git/static/js/453.4bba39a9.chunk.js.map"
+    "main.css": "/Live-weather-Project/static/css/main.31d6cfe0.css",
+    "main.js": "/Live-weather-Project/static/js/main.c3c852f1.js",
+    "static/js/453.4bba39a9.chunk.js": "/Live-weather-Project/static/js/453.4bba39a9.chunk.js",
+    "index.html": "/Live-weather-Project/index.html",
+    "main.c3c852f1.js.map": "/Live-weather-Project/static/js/main.c3c852f1.js.map",
+    "453.4bba39a9.chunk.js.map": "/Live-weather-Project/static/js/453.4bba39a9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.31d6cfe0.css",
-    "static/js/main.9f8b6d3a.js"
+    "static/js/main.c3c852f1.js"
   ]
 }
